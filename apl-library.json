@@ -1,18 +1,19 @@
 {
-  "name": "sunpy",
-  "version": "1.0.0",
-  "title": "مكتبة sunpy للغة APL",
-  "description": "فيزياء الشمس. كلمات عربية للغة APL تلف حزمة sunpy.",
-  "entry": "sunpy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sunpy"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sunpy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sunpy"
+ "name": "sunpy",
+ "version": "1.0.0",
+ "title": "مكتبة sunpy للغة APL",
+ "description": "فيزياء الشمس. كلمات عربية للغة APL تلف حزمة sunpy.",
+ "entry": "sunpy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sunpy"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sunpy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sunpy",
+ "package": "sunpy"
 }
